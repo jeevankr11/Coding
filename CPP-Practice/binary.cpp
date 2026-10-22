@@ -27,9 +27,9 @@ int BinaryToDec(int binNum){
 }
 
 int main(){
-    char decNum = 'b';
-    //int binNum = 1011100;
-    cout << decToBinary(decNum) << endl;
-    //cout << BinaryToDec(binNum) << endl;
+    //int decNum = 45;
+    int binNum = 10111100110110101111110100000001;
+    //cout << decToBinary(decNum) << endl;
+    cout << BinaryToDec(binNum) << endl;
     return 0;
 }

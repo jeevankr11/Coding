@@ -28,5 +28,4 @@ int main()
     printf("%d is an Armstrong number.\n", i);
     }
     return 0;
-
 }

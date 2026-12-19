@@ -8,6 +8,7 @@ int main()
     if (num <= 0)
     {
         printf("Please enter a positive integer.\n");
+        return 0;
     }
     else
     {
@@ -26,8 +27,5 @@ int main()
     else
     printf("%d. ", div[k]);
 }
-
-
-
     return 0;
 }

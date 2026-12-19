@@ -4,7 +4,7 @@ int main()
     int n;
     printf("Enter the number of element for array (less than 100): ");
     scanf("%d", &n);
-    if(n>100 && n<=0)
+    if(n>100 || n<=0)
     {
         printf("Invalid Array.");
         return 0;

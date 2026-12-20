@@ -3,13 +3,13 @@ int main()
 {
     int div=10, rem  ;
     for(int i=0; i<=999; i++)
-    {int dig=0;
+        {int dig=0;
         int num = i, num1 = i;
-    while(num > 0)
-    {
-        num = num/div;
-        dig++;
-    }
+        while(num > 0)
+        {
+            num = num/div;
+            dig++;
+        }
     {if(i == 0)
     dig = 1;
     }

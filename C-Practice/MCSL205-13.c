@@ -1,5 +1,4 @@
 #include<stdio.h>
-#include<conio.h>
 int main()
 {
     float sum[10][10], sub[10][10], mult[10][10];

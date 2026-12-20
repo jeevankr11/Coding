@@ -1,10 +1,22 @@
 #include <stdio.h>
 void main()
 {
-    float x;
+    int a, b;
 
-    printf("Enter value in Celicius: ");
-    scanf("%f",&x);
-    printf("The value of %g degree Celsius is %g degree Fahrenheit.", x, x*9/5+32);
+    printf("Enter Year: ");
+    scanf("%d",&a);
     
+    if (a%4==0 && a%100!=0)
+    {
+        printf("%d is a leap year.", a);
+    }
+    else if (a%400==0)
+    {
+        printf("%d is a leap year.", a);
+    }
+    else
+    {
+        printf("%d is not a leap year.", a);
+    }
 }
+        

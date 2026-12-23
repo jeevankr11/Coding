@@ -1,70 +1,28 @@
-#include <stdio.h>
-
+#include<stdio.h>
+int factorial (int n)
+{
+    if (n==0 || n==1)
+    {
+        return 1;
+    }
+    return n * factorial(n-1);
+}
 int main()
 {
-    char input;
-    float kmsToMiles = 0.621371;
-    float inchesToFoot = 0.0833333;
-    float cmsToInches = 0.393701;
-    float poundToKgs = 0.453592;
-    float inchesToMeters = 0.0254;
-    float first, second;
-
+    int n;
+    printf("Enter any integer: ");
+    scanf("%d", &n);
+    if (n < 0)
+    {
+        printf("Factorial can not be determined for negative integers.");
+    }
+    else
+    {
+        int mul = factorial(n);
+        printf("The factorial for %d is %d. ", n, mul);
+    }
     
 
-    while (1)
-    {
-        printf("Enter the input character. q to quit\n       1. kms to miles\n       2. inches to foot\n       3. cms to inches\n       4. pound to kgs\n       5. inches to meters\n");
-cont:
-        scanf(" %c", &input);
-        //    printf("The character is '%c'", input);
-        switch (input)
-        {
-        case 'q':
-            printf("Quitting the program...");
-            goto end;
-
-        case '1':
-            printf("Enter quantity in terms of first unit\n");
-            scanf("%f", &first);
-            second = first * kmsToMiles;
-            printf("%.2f Kms is equal to %.2f Miles\n\n\n", first, second);
-            goto end;
-
-        case '2':
-            printf("Enter quantity in terms of first unit\n");
-            scanf("%f", &first);
-            second = first * inchesToFoot;
-            printf("%f Inches is equal to %f Foot\n", first, second);
-            goto end;
-
-        case '3':
-            printf("Enter quantity in terms of first unit\n");
-            scanf("%f", &first);
-            second = first * cmsToInches;
-            printf("%f Cms is equal to %f Inches\n", first, second);
-            goto end;
-
-        case '4':
-            printf("Enter quantity in terms of first unit\n");
-            scanf("%f", &first);
-            second = first * poundToKgs;
-            printf("%f Pounds is equal to Kgs %f \n", first, second);
-            goto end;
-
-        case '5':
-            printf("Enter quantity in terms of first unit\n");
-            scanf("%f", &first);
-            second = first * inchesToMeters;
-            printf("%f inches is equal to %f meters \n", first, second);
-            goto end;
-
-        default:
-            printf("In defult now");
-            break;
-        }
-    }
-end:
-goto cont;
     return 0;
+
 }
